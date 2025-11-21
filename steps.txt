@@ -1,0 +1,106 @@
+                                PART 1
+-----------------------------------------------------------------------
+
+
+Task 1 - Activate the ospf protocol 
+
+
+ Use process ID 10 to activate the ospf in all routers 
+
+
+a. active the ospf using the necessary interfaces on the routers on RJ-BRANCH 
+
+
+b. active the ospf using the network parameter and the wild card mask 
+
+
+all router must be on AREA 0 
+
+
+
+Task 2 - Configure Router ID 
+
+RTR-1: 9.9.9.9 
+
+RTR-2: 8.8.8.8 
+
+RTR-3: 7.7.7.7 
+
+
+
+Task 3 - Customizing Ospf 
+
+
+a. Configure RTR-1 with the highest interface priority, he is going to be always the DR from broadcast domain. 
+
+
+b. On the RTR-1 Configure a default-route for internet using the outside interface serial 0/1/1. 
+
+
+c. advertise this default-route for all routers on AIRBNB enterprise 
+
+
+d. Configure the ospf route update not being send in interfaces that no is necessary and not have neighbor adjacency. 
+
+
+
+---------------------------------------------------------------------- 
+                              PART 2 
+---------------------------------------------------------------------- 
+
+
+Task 1- Config static nat  
+
+
+a. Do the configuration on nat static for the equipment "partner server" can be translated for a public address: 192.0.2.115 
+
+
+after make this configuration, valid if the translation is happen in RTR-1 
+
+
+
+
+Task 2 - Configure PAT 
+
+
+a. make an access-list 1 allowing that all IPs of the network 192.168.0.0/16 can be translated. 
+
+
+b. make a NAT pool with the name POOL-1. This pool must be use the following range of Public IPs for translation: 192.0.2.116 - 192.0.2.118. 
+
+
+c. Configure the NAT Overload (PAT) for all incoming and outcoming traffic of this LAN can be translated 
+
+
+
+
+-----------------------------------------------------------------------                  
+                                PART 3
+-----------------------------------------------------------------------
+
+Task 1 - Configure the ACL
+
+
+Configure access control lists to meet the requirements below:
+Attention: Use the host and any commands whenever possible.
+
+Also, remember to include an explicit line at the end with the deny any condition so that
+the history can be logged with ACL match records.
+Place the created ACLs in the most efficient location in the topology.
+
+
+a. Create a standard ACL blocking anyone outside the 192.168.0.0/16 network from accessing RTR-1 via telnet. Name this access list VTY-BLOCK. After creating the ACL and applying it correctly, validate its functionality.
+
+
+b. Create a standard access list that blocks access between hosts in LAN A and hosts in LAN B only. Use number 10 for this access list.
+
+
+
+c. Create an extended access list blocking HTTP access from hosts in LAN-D to the Utility Server. All other traffic
+
+
+
+
+
+
+
